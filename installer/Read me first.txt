@@ -1,0 +1,65 @@
+EXHIBIT PDF CONVERTER 2.1
+
+Double-click the setup file (Full or Lite). Wait for setup to finish, then
+select Open converter to start using it.
+After that, open it with the desktop or Start menu shortcut.
+
+Choose Convert one file or Convert a batch. Pick files already stored on this
+computer, or drag them from File Explorer onto the window. Add an optional
+exhibit header and choose a local output folder. Click Convert and use Open
+folder to find your PDF. Try with sample files on the start screen opens
+made-up documents to practise with. Rest the mouse on any heading or button
+for a short explanation, and see the Help menu for more.
+
+In a batch, use Add files or Add folder as often as you like. Click Remove
+beside a file to take it off the list. Check the files you want and click
+Convert selected, or click Convert all to process the whole list.
+Remove selected and Clear list leave the files on your computer untouched.
+
+Each file has a Description for the annex, filled in from the file. Type
+over it if you like. Save annex, or Convert all while its annex option is
+checked, saves Annex A - List of exhibits.docx in the output folder.
+Exhibits without a PDF are marked in the annex, and the summary shows an
+Annex A check of what it lists.
+
+Optional numbering in a batch
+Drag an original file name or check rows and click Move up or Move down.
+Choose Number files, enter a first name such as Annex 001, and preview
+the order. You can also use these names as PDF headers. Click Apply names,
+then edit any exceptions before converting. The original files stay intact.
+
+Build exhibit list from report
+Choose a Word report and the case folder. The app finds bold citations in
+round brackets, suggests a file for each one and numbers the exhibits.
+No report yet? Choose A list I made and pick a Notepad or Word file with
+one citation per line. The list order becomes the exhibit order.
+Check every suggestion, choose a file where it says Unclear, then save the
+list or send it to the converter. Add citation adds one the app missed.
+The batch shows the citations, greys out exhibits without a file and
+renumbers when you move rows. Back to exhibit list returns to the review.
+Rest the mouse on a file to see what it is. The batch suggests a
+description of each exhibit, and Convert all saves Annex A - List of
+exhibits.docx with every exhibit and its description.
+A citation that repeats an earlier one joins its exhibit automatically.
+Choose Not a repeat in its file list to separate it again.
+README.txt in the source archive under
+Source and licenses explains each step.
+
+To share the results, choose a synced library under SharePoint folders.
+Use Browse to pick a case subfolder. OneDrive can upload PDFs and batch
+logs saved there. Keep the local default for files that must stay private.
+
+The Full setup includes the programs used to convert documents and emails.
+The Lite setup installs the app only. It uses the Microsoft Edge that comes
+with Windows and needs LibreOffice installed to convert Word, Excel and
+PowerPoint files. Both work offline once the programs are present. The app
+leaves the original files in place.
+
+For opening files embedded in email PDFs, use Adobe Acrobat Reader. The PDF
+reader controls which file types it can open.
+
+To remove the converter, use Installed apps in Windows Settings. Uninstalling
+the converter leaves the exhibits and logs you saved.
+
+This installer is for 64-bit Windows. The installed Source and licenses folder
+contains the source and third-party license information.

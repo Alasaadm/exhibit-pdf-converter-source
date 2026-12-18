@@ -1,0 +1,51 @@
+REBUILD THE WINDOWS INSTALLERS (FULL AND LITE)
+
+Use 64-bit Windows and Python 3.11. In the application source folder, create
+the .venv environment with requirements.txt and install PyInstaller 6.11.0
+in that environment. Run installer/build-windows.ps1 from PowerShell.
+The version comes from installer/Setup.cs and must match the first line of
+installer/Read me first.txt. The installers are written to release/vVERSION.
+To package a saved copy of an earlier version, pass its folder, for example
+-Source versions/v1.9. An existing installer is kept unless you add -Replace.
+
+Two editions come from the same script:
+  build-windows.ps1         Exhibit-PDF-Converter-Setup-Full.exe
+      Offline. Bundles LibreOffice and Chromium (about 1 GB).
+  build-windows.ps1 -Lite   Exhibit-PDF-Converter-Setup-Lite.exe
+      The app only (about 300 MB). It uses the Microsoft Edge that comes with
+      Windows and a LibreOffice already installed on the computer. Setup says
+      so when LibreOffice is missing. Lite does not need the three payloads
+      below.
+
+The full build expects these files at its default paths. You can supply different
+paths with -Office, -Browser or -UpstreamSources.
+
+* .setup/LibreOffice is the administrative extraction of the unmodified
+  LibreOffice 26.8.3 Windows x64 MSI. It includes program/python.exe and the
+  Microsoft VC runtime files supplied with the MSI under System64.
+* .setup/package-browser contains Playwright 1.66.0's version 1259 Chromium
+  headless shell for Windows x64. Set PLAYWRIGHT_BROWSERS_PATH to the absolute
+  path of that folder, then run python -m playwright install --only-shell chromium
+  with the project environment during the build.
+* .setup/package-sources contains the four exact archives named in
+  installer/package-materials.py. They are included in this distribution
+  under Source and licenses/Upstream source.
+
+The setup launcher is compiled with the Windows .NET Framework 4.x compiler.
+The installer and SHA-256 checksum are written to release/vVERSION. Computer accounts
+can install from the resulting EXE without Python, the compiler or internet
+access. For a test extraction without registration or shortcuts, run the
+installer with --test-extract ABSOLUTE_TEST_DIRECTORY. Use a new directory
+dedicated to that test extraction.
+
+MICROSOFT STORE PACKAGE (MSIX)
+
+installer/build-msix.ps1 packages the Full edition for the Store. It needs
+the Full payloads above and the Microsoft.Windows.SDK.BuildTools NuGet
+package unpacked in .setup/sdk-tools. Before uploading, put the values from
+Partner Center > Product identity in installer/msix/identity.json: Package/
+Identity/Name, Publisher and Publisher display name. DisplayName must be a
+name reserved for the app. The package is written to release/vVERSION and is
+left unsigned, because the Store signs it. Add -UseStaged to repackage
+without freezing the application again. Each new upload needs a higher
+version in installer/Setup.cs.

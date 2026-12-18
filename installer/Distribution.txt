@@ -1,0 +1,43 @@
+EXHIBIT PDF CONVERTER — SOURCE AND THIRD-PARTY SOFTWARE
+
+The application source in this distribution is offered under the GNU Affero
+General Public License, version 3. Extract it from Exhibit PDF Converter
+source.zip. The archive includes the Windows build and installation scripts.
+The full license texts and component notices are supplied in this folder and
+in the upstream archives. Third-party components keep their own licenses.
+
+PyMuPDF and MuPDF
+  PyMuPDF 2.2 and its MuPDF 1.28.6 core are used under AGPLv3. The matching
+  wrapper and core source archives are in Upstream source.
+  https://pymupdf.io/licensing
+  https://pypi.org/project/PyMuPDF/2.2/#files
+  https://mupdf.com/releases/history
+
+extract-msg and pcodedmp
+  The release source archives and their license texts are in Upstream source.
+  https://github.com/TeamMsgExtractor/msg-extractor
+  https://github.com/bontchev/pcodedmp
+
+TkinterDnD2 0.7.0 and tkDnD 2.10
+  Drag and drop from File Explorer. The wrapper is MIT licensed and tkDnD is
+  BSD licensed. Both license texts are in the tkinterdnd2 folder here.
+  https://github.com/Eliav2/tkinterdnd2
+  https://github.com/petasis/tkdnd
+
+LibreOffice 26.8.3.1 (Full installer only)
+  The private LibreOffice executable is separate from the converter. Its
+  license and notice files are installed under App/LibreOffice. Obtain the
+  matching LibreOffice 26.8.3 source from The Document Foundation.
+  https://www.libreoffice.org/licenses/
+  https://download.documentfoundation.org/libreoffice/src/26.8.3/
+
+Chromium headless shell 160.0.8195.19 (Full installer only)
+  App/Chromium includes its ABOUT and LICENSE.headless_shell files.
+  https://chromium.googlesource.com/chromium/src/+/refs/tags/160.0.8195.19/
+  https://github.com/GoogleChromeLabs/chrome-for-testing
+
+The bundled Python library licenses and versions are listed here by project.
+Microsoft Edge and Adobe Acrobat Reader are separate products and are not
+distributed by this installer. The Windows setup source is included in the
+source archive. The app executable was frozen with PyInstaller.
+  https://pyinstaller.org/en/stable/license.html

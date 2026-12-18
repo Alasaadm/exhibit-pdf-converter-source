@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.local-deps/
+.setup/
+.verification/
+.test-workspace-fixtures/
+build/
+dist/
+release/
+*.spec
+versions/

@@ -1,0 +1,27 @@
+EXHIBIT PDF CONVERTER 2.1
+
+Open the app from the Start menu.
+
+Choose Convert one file or Convert a batch. Pick files already stored on this
+computer, or drag them from File Explorer onto the window. Add an optional
+exhibit header and choose a local output folder. Click Convert and use Open
+folder to find your PDF. Try with sample files on the start screen opens
+made-up documents to practise with. Rest the mouse on any heading or button
+for a short explanation, and see the Help menu for more.
+
+To build an exhibit list, choose Build exhibit list from report, then a Word
+report that cites its evidence in bold round brackets, or your own list of
+citations, and the case folder. Check every suggestion before converting.
+
+When the app cannot use the folder beside your files (a cloud or network
+folder, for example), it saves to Exhibit PDF Converter\Converted in your
+user folder.
+
+For opening files embedded in email PDFs, use Adobe Acrobat Reader.
+
+To remove the app, use Installed apps in Windows Settings. Your exhibits and
+logs are kept.
+
+This app is offered under the GNU Affero General Public License, version 3.
+Ask the person who shared the app with you for the source code and the
+third-party license information.
